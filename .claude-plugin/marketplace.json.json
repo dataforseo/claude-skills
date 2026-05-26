@@ -1,0 +1,31 @@
+{
+  "name": "dataforseo-skills",
+  "owner": {
+    "name": "DataForSEO",
+	"url": "https://dataforseo.com/"
+  },
+  "metadata": {
+    "description": "DataForSEO Skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "amazon-skills",
+      "description": "Amazon competitor and pricing intelligence skills powered by the DataForSEO MCP. Audit competitors by ASIN or keyword and analyze pricing positioning against the Buy Box",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/amazon-competitor-auditor",
+        "./skills/pricing-strategy"
+      ],
+	  "keywords": [
+		"amazon",
+		"ecommerce",
+		"competitor-analysis",
+		"pricing",
+		"dataforseo",
+		"buy-box"
+	  ]
+    }
+  ]
+}
